@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+  </head>
+  <body>
+    <form>
+      <div>
+        <label for="Name">Enter First Name:</label>
+        <input type="text" id="Name" placeholder="John" />
+      </div>
+      <div>
+        <label for="Email">Enter Email:</label>
+        <input type="email" id="Email" placeholder="John@example.com" />
+      </div>
+      <input type="submit" value="Submit" />
+    </form>
+
+    <form>
+      <input type="checkbox" id="vehicle1" value="Bike" />
+      <label for="vehicle1"> I have a bike</label><br />
+      <input type="checkbox" id="vehicle2" value="Car" />
+      <label for="vehicle2"> I have a car</label><br />
+      <input type="checkbox" id="vehicle3" value="Boat" />
+      <label for="vehicle3"> I have a boat</label><br /><br />
+      <input type="submit" value="Submit" />
+    </form>
+
+    <form>
+      <p>Please select your favorite Web language:</p>
+      <input type="radio" id="html" name="fav_language" value="HTML" />
+      <label for="html">HTML</label><br />
+      <input type="radio" id="css" name="fav_language" value="CSS" />
+      <label for="css">CSS</label><br />
+      <input
+        type="radio"
+        id="javascript"
+        name="fav_language"
+        value="JavaScript"
+      />
+      <label for="javascript">JavaScript</label>
+
+      <br />
+
+      <p>Please select your age:</p>
+      <input type="radio" id="age1" name="age" value="30" />
+      <label for="age1">0 - 30</label><br />
+      <input type="radio" id="age2" name="age" value="60" />
+      <label for="age2">31 - 60</label><br />
+      <input type="radio" id="age3" name="age" value="100" />
+      <label for="age3">61 - 100</label><br /><br />
+      <input type="submit" value="Submit" />
+    </form>
+    <form>
+      <h1>Display a Range Field</h1>
+      <label for="vol">Volume(0-100):</label>
+      <input type="range" id="vol" />
+      <input type="submit" value="Submit" />
+    </form>
+
+    <form>
+      <h1>Display a reset button</h1>
+      <div>
+        <label for="Name">First Name:</label>
+        <input type="text" id="Name" placeholder="John" />
+      </div>
+      <div>
+        <label for="Email">Enter your mail:</label>
+        <input type="email" id="Email" />
+      </div>
+      <input type="reset" value="reset" />
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>
